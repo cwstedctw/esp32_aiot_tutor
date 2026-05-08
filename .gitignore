@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.uv/
+uv.lock
+build/
+dist/
+*.egg-info/
+setup.log
+tutor.log
+sessions/
+_debug_*.py

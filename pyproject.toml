@@ -1,0 +1,31 @@
+[project]
+name = "esp32-aiot-tutor"
+version = "0.1.0"
+description = "Vibe-coding desktop tutor for elementary AIOT class on ESP32 + EZ Start Kit+"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "esptool",
+    "mpremote",
+    "anthropic>=0.40",
+    "openai>=1.50",
+    "google-genai>=0.3",
+    "PySide6>=6.7",
+    "python-dotenv>=1.0",
+    "jinja2>=3.1",
+    "SpeechRecognition>=3.10",
+    "pyaudio>=0.2.14",
+]
+
+[project.optional-dependencies]
+voice = [
+    "vosk>=0.3.45",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
